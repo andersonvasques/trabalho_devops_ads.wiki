@@ -2,7 +2,7 @@
 
 ## Requisitos
 
-Para executar o projeto é necessário possuir um ambiente com suporte a PHP.
+Para executar o projeto é necessário possuir o Docker e Docker Compose instalados na máquina.
 
 ## Clonando o projeto
 
