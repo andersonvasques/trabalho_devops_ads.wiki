@@ -14,7 +14,9 @@ git clone https://github.com/andersonvasques/trabalho_devops_ads.git
 
 Entre no diretório:
 
+```
 cd trabalho_devops_ads
+```
 
 ## Executando
 
