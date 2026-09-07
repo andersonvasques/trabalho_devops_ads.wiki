@@ -2,11 +2,6 @@
 
 O projeto possui atualmente a seguinte estrutura:
 
-trabalho_devops_ads/
-├── index.php
-├── produtos.php
-└── contato.php
-
 ## index.php
 
 Página inicial da aplicação.
