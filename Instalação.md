@@ -8,7 +8,9 @@ Para executar o projeto é necessário possuir um ambiente com suporte a PHP.
 
 Clone o repositório utilizando Git:
 
+```
 git clone https://github.com/andersonvasques/trabalho_devops_ads.git
+```
 
 Entre no diretório:
 
