@@ -1,1 +1,0 @@
-https://github.com/andersonvasques/trabalho_devops_ads/wiki/Estrutura-do-projeto
