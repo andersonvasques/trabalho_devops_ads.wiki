@@ -16,9 +16,13 @@ cd trabalho_devops_ads
 
 ## Executando
 
-O projeto pode ser executado utilizando o servidor embutido do PHP:
+O projeto pode ser executado utilizando o Docker.
 
-php -S localhost:8000
+Após clonar o projeto, é necessário rodar o comando:
+
+docker compose up -d --build
+
+Rodando o comando acima será criado os containers: php, nginx e composer.
 
 Depois acesse no navegador:
 
