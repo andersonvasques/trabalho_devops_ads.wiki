@@ -28,7 +28,7 @@ Após clonar o projeto, é necessário rodar o comando:
 docker compose up -d --build
 ```
 
-Rodando o comando acima será criado os containers: php, nginx e composer.
+Rodando o comando acima será criado os containers: php e nginx.
 
 Depois acesse no navegador:
 
